@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartGadget Pro - Landing Page</title>
+  <style>
+    /* Reset & base styles */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 20px;
+    }
+
+    /* Product Section */
+    .product {
+      background: white;
+      padding: 20px;
+      border: 2px solid #ddd;
+      margin-bottom: 30px;
+      border-radius: 10px;
+      box-sizing: border-box; /* Box model */
+    }
+
+    .product h2 {
+      color: #2c3e50;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      background: #e67e22;
+      color: white;
+      padding: 12px 20px;
+      margin-top: 15px;
+      text-decoration: none;
+      border-radius: 5px;
+      border: none;
+      cursor: pointer;
+    }
+
+    .cta-btn:hover {
+      background: #d35400;
+    }
+
+    /* Newsletter Signup Form */
+    .signup {
+      background: #fff;
+      padding: 20px;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      box-sizing: border-box;
+    }
+
+    .signup h3 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+
+    form label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+
+    form input, form select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #aaa;
+      border-radius: 5px;
+      box-sizing: border-box;
+    }
+
+    form input[type="checkbox"] {
+      width: auto;
+      margin-right: 10px;
+    }
+
+    form .form-group {
+      margin-bottom: 15px;
+    }
+
+    form button {
+      background: #2c3e50;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    form button:hover {
+      background: #34495e;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #2c3e50;
+      color: white;
+      margin-top: 20px;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>SmartGadget Pro</h1>
+    <p>The future of smart living, in your hands.</p>
+  </header>
+
+  <main>
+    <!-- Product Description -->
+    <section class="product">
+      <h2>Why Choose SmartGadget Pro?</h2>
+      <p>SmartGadget Pro is the ultimate companion for modern lifestyles. With advanced AI features, 
+         long-lasting battery, and sleek design, it helps you stay connected and productive anytime, anywhere.</p>
+      <button class="cta-btn">Buy Now</button>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="signup">
+      <h3>Sign Up for Updates</h3>
+      <p>Subscribe to our newsletter and get exclusive offers and updates!</p>
+
+      <form>
+        <div class="form-group">
+          <label for="fullname">Full Name:</label>
+          <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="interest">Interested In:</label>
+          <select id="interest" name="interest">
+            <option value="product-updates">Product Updates</option>
+            <option value="offers">Special Offers</option>
+            <option value="events">Events & Launches</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>
+            <input type="checkbox" name="subscribe" required>
+            I agree to receive newsletters and promotional emails.
+          </label>
+        </div>
+
+        <button type="submit">Subscribe Now</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 SmartGadget Pro | All Rights Reserved</p>
+  </footer>
+</body>
+</html>

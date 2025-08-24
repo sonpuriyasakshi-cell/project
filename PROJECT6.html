@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple E-commerce Store</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f9f9f9;
+            color: #333;
+        }
+
+        header {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 10px;
+        }
+
+        section.products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+        }
+
+        article.product {
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+            width: 250px;
+            box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        article.product h2 {
+            font-size: 1.2rem;
+            margin: 10px 0;
+            color: #2c3e50;
+        }
+
+        article.product p.description {
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        article.product p.price {
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        article.product button {
+            background: #e67e22;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        article.product button:hover {
+            background: #d35400;
+        }
+
+        /* Sold Out Styling */
+        .status.sold-out {
+            color: red;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        article.product.sold-out button {
+            background: #aaa;
+            cursor: not-allowed;
+        }
+
+        article.product.sold-out button:hover {
+            background: #aaa;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>My Online Store</h1>
+        <p>Quality products at your fingertips</p>
+    </header>
+
+    <!-- Product Listing -->
+    <main>
+        <section class="products">
+
+            <article class="product">
+                <h2>Wireless Headphones</h2>
+                <p class="description">High-quality sound with noise cancellation.</p>
+                <p class="price">$99.99</p>
+                <button>Add to Cart</button>
+            </article>
+
+            <article class="product">
+                <h2>Smart Watch</h2>
+                <p class="description">Track fitness, heart rate, and notifications.</p>
+                <p class="price">$149.99</p>
+                <button>Add to Cart</button>
+            </article>
+
+            <article class="product sold-out">
+                <h2>Portable Speaker</h2>
+                <p class="description">Compact speaker with powerful bass.</p>
+                <p class="price">$59.99</p>
+                <button disabled>Add to Cart</button>
+                <p class="status sold-out">Sold Out</p>
+            </article>
+
+            <article class="product">
+                <h2>Gaming Mouse</h2>
+                <p class="description">Ergonomic design with RGB lighting.</p>
+                <p class="price">$39.99</p>
+                <button>Add to Cart</button>
+            </article>
+
+            <article class="product">
+                <h2>4K Monitor</h2>
+                <p class="description">Ultra HD display with vibrant colors.</p>
+                <p class="price">$299.99</p>
+                <button>Add to Cart</button>
+            </article>
+
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 My Online Store | All rights reserved</p>
+    </footer>
+
+</body>
+
+</html>

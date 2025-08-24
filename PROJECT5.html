@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sticky Navigation Example</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+            /* enables smooth scrolling */
+        }
+
+        /* Navigation bar */
+        nav {
+            position: sticky;
+            top: 0;
+            /* sticks to the top */
+            background: #2c3e50;
+            color: white;
+            padding: 15px;
+            z-index: 1000;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Section styling */
+        section {
+            padding: 80px 20px;
+            height: 100vh;
+            /* makes each section tall for scrolling */
+        }
+
+        #home {
+            background: #f1c40f;
+        }
+
+        #about {
+            background: #1abc9c;
+            color: white;
+        }
+
+        #services {
+            background: #3498db;
+            color: white;
+        }
+
+        #contact {
+            background: #9b59b6;
+            color: white;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Sticky Navigation Bar -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Scrollable Sections -->
+    <section id="home">
+        <h1>Welcome to My Website</h1>
+        <p>Scroll down to see the sticky navigation bar in action!</p>
+    </section>
+
+    <section id="about">
+        <h1>About Us</h1>
+        <p>
+            This is the about section. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Proin bibendum mi sed lorem pharetra, ac laoreet arcu ullamcorper.
+        </p>
+    </section>
+
+    <section id="services">
+        <h1>Our Services</h1>
+        <p>
+            Here we describe our services. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Integer feugiat ex non felis luctus, a feugiat velit faucibus.
+        </p>
+    </section>
+
+    <section id="contact">
+        <h1>Contact Us</h1>
+        <p>
+            Get in touch with us. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Curabitur ut lacus nec sapien pellentesque elementum.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 My Website | All rights reserved</p>
+    </footer>
+
+</body>
+
+</html>

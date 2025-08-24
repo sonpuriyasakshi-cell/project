@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+        }
+
+        .services-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .service-card {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            width: 45%;
+            /* 2-column by default */
+            box-sizing: border-box;
+            transition: transform 0.2s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-card h2 {
+            color: #2980b9;
+            margin-top: 0;
+        }
+
+        .service-card p {
+            color: #555;
+            line-height: 1.5;
+        }
+
+        /* 📱 Small Screens (mobile): stack vertically */
+        @media (max-width: 600px) {
+            .service-card {
+                width: 100%;
+            }
+        }
+
+        /* 📟 Medium Screens (tablet): single column, wider */
+        @media (min-width: 601px) and (max-width: 992px) {
+            .service-card {
+                width: 80%;
+            }
+        }
+
+        /* 💻 Large Screens (desktop): 2 columns (default above) */
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Services</h1>
+
+    <div class="services-container">
+        <section class="service-card">
+            <h2>Web Development</h2>
+            <p>We build fast, responsive, and modern websites tailored to your business needs using HTML, CSS, and
+                JavaScript.</p>
+        </section>
+
+        <section class="service-card">
+            <h2>Graphic Design</h2>
+            <p>Our creative designers deliver stunning graphics and brand identities that make your business stand out.
+            </p>
+        </section>
+
+        <section class="service-card">
+            <h2>SEO Optimization</h2>
+            <p>We improve your website’s visibility with powerful SEO strategies to drive more traffic and boost
+                conversions.</p>
+        </section>
+
+        <section class="service-card">
+            <h2>Digital Marketing</h2>
+            <p>From social media to paid campaigns, we help you reach your audience effectively and grow your brand.</p>
+        </section>
+    </div>
+
+</body>
+
+</html>
